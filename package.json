@@ -1,0 +1,25 @@
+{
+  "name": "cap-rest",
+  "version": "1.0.0",
+  "dependencies": {
+    "@sap/cds": "^9.9.1"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.4"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true,
+  "cds": {
+    "requires": {
+      "jsonplaceholder": {
+        "kind": "rest",
+        "credentials": {
+          "url": "https://jsonplaceholder.typicode.com",
+          "requestTimeout": 10000
+        }
+      }
+    }
+  }
+}
